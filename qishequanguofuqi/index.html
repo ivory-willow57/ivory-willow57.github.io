@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妻社_全国夫妻论坛官方_夫妻交流社区</title>
+<meta name="description" content="妻社是全国夫妻论坛官方社区，聚焦夫妻情感交流、婚姻经营、家庭生活与同城互动，提供真实可信的交流版块与夫妻互助内容。">
+<meta name="keywords" content="妻社,全国夫妻论坛官方,夫妻论坛,夫妻交流社区,婚姻经营,情感交流">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "妻社",
+  "alternateName": "妻社 全国夫妻论坛官方",
+  "url": "https://www.qishe.example/",
+  "description": "妻社是全国夫妻论坛官方社区，聚焦夫妻情感交流、婚姻经营、家庭生活与同城互动。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.qishe.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-deep:#1d4d4a;
+  --brand-soft:#e6f2f1;
+  --accent:#d9773c;
+  --accent-soft:#fbeade;
+  --ink:#1c2626;
+  --ink-2:#41514f;
+  --ink-3:#6c7d7a;
+  --line:#d3e0de;
+  --card:#ffffff;
+  --bg:#f3f8f7;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,77,74,.10);
+  --shadow-sm:0 4px 14px rgba(29,77,74,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.5rem;font-weight:800;letter-spacing:.04em;color:var(--brand-deep);
+  flex-shrink:0;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),#59a39d);
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.logo small{display:block;font-size:.62rem;letter-spacing:.14em;color:var(--ink-3);font-weight:500;line-height:1.2}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.main-nav a:active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:2.7rem;height:2.7rem;border:1px solid var(--line);border-radius:12px;
+  background:#fff;color:var(--brand-deep);font-size:1.3rem;cursor:pointer;
+}
+.search-box{display:flex;align-items:center;gap:.4rem;margin-left:.6rem}
+.search-box input{
+  width:9.5rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.88rem;color:var(--ink);background:#fff;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);outline:none}
+.search-btn{
+  padding:.45rem .9rem;border:none;border-radius:999px;background:var(--brand);color:#fff;
+  font-size:.88rem;cursor:pointer;transition:background .2s;
+}
+.search-btn:hover{background:var(--brand-deep)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#1d4d4a 0%,#2f6f6b 48%,#4b9791 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -40% -8%;height:70%;
+  background:radial-gradient(circle at 30% 0%,rgba(255,255,255,.14),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd9b8}
+.hero p{margin:0 0 1.5rem;color:#dcefed;font-size:1.02rem;max-width:34em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;list-style:none;padding:0}
+.hero-badges li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);
+  padding:.3rem .85rem;border-radius:999px;font-size:.83rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c26327}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:16px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.82rem;color:#d9ecea;margin-top:.7rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.25rem;color:#ffd9b8}
+.hero-stats span{font-size:.78rem;color:#cfe4e2}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-title{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .5rem;color:var(--brand-deep)}
+.section-sub{color:var(--ink-3);margin:0 0 2rem;font-size:.98rem}
+.section-head{max-width:44em}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-grid p{color:var(--ink-2)}
+.about-points{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.7rem}
+.about-points li{
+  display:flex;gap:.7rem;align-items:flex-start;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;
+  box-shadow:var(--shadow-sm);font-size:.94rem;color:var(--ink-2);
+  transition:transform .2s,border-color .2s;
+}
+.about-points li:hover{transform:translateX(4px);border-color:var(--brand)}
+.about-points b{color:var(--brand-deep)}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  padding:.4rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b6d3d0}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-tag{align-self:flex-start;font-size:.75rem;background:var(--brand-soft);color:var(--brand-deep);padding:.15rem .65rem;border-radius:999px}
+.card h3{margin:0;font-size:1.05rem;line-height:1.5;color:var(--ink)}
+.card p{margin:0;font-size:.9rem;color:var(--ink-3);flex:1}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:var(--ink-3);flex-wrap:wrap}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.2rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#b5541c;font-weight:600}
+.empty-tip{display:none;margin-top:1rem;padding:1rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-3);font-size:.92rem}
+
+/* topics list */
+.topic-list{display:grid;gap:1rem}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  display:flex;gap:1rem;align-items:flex-start;box-shadow:var(--shadow-sm);
+  transition:border-color .2s,transform .2s;
+}
+.topic:hover{border-color:var(--brand);transform:translateY(-2px)}
+.topic-idx{
+  flex-shrink:0;width:2.2rem;height:2.2rem;border-radius:10px;
+  background:var(--accent-soft);color:#b5541c;display:grid;place-items:center;font-weight:700;font-size:.95rem;
+}
+.topic h3{margin:0 0 .25rem;font-size:1.02rem}
+.topic p{margin:0;font-size:.9rem;color:var(--ink-3)}
+.topic-side{margin-left:auto;text-align:right;flex-shrink:0;font-size:.8rem;color:var(--ink-3)}
+.fav-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.2rem .7rem;font-size:.78rem;cursor:pointer;color:var(--ink-2);transition:all .2s}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.fav-btn.is-fav{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;
+  transition:border-color .2s;
+}
+.faq-item.is-open{border-color:var(--brand)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .mark{color:var(--brand);font-weight:700;transition:transform .25s}
+.faq-item.is-open .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.is-open .faq-a{max-height:320px;padding-bottom:1.1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* join */
+.join{
+  background:linear-gradient(135deg,#1d4d4a,#2f6f6b);color:#fff;border-radius:24px;
+  padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow);
+}
+.join h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.85rem)}
+.join p{margin:0 auto 1.6rem;max-width:40em;color:#d5eae8;font-size:.97rem}
+.join-actions{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#132a29;color:#a9c2c0;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem}
+.site-footer a{color:#a9c2c0}
+.site-footer a:hover{color:#fff;text-decoration:none}
+.footer-brand{font-size:1.3rem;font-weight:800;color:#fff;margin:0 0 .6rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8faaa8;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+  background:#1c2626;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.is-open{opacity:1;transform:translateX(-50%) translateY(0)}
+.modal{
+  position:fixed;inset:0;background:rgba(19,42,41,.55);display:none;place-items:center;z-index:180;padding:1.2rem;
+}
+.modal.is-open{display:grid}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-deep)}
+.modal-box p{margin:0 0 1.2rem;color:var(--ink-2);font-size:.94rem}
+.close-modal{
+  margin-top:.6rem;width:100%;padding:.7rem;border-radius:999px;border:none;
+  background:var(--brand);color:#fff;cursor:pointer;font-size:.92rem;font-family:inherit;
+}
+.close-modal:hover{background:var(--brand-deep)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:120;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-sm);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.back-top.is-show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-soft)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 5vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.is-open{display:flex}
+  .main-nav a{padding:.65rem .8rem}
+  .search-box{margin-left:0;padding-top:.4rem}
+  .search-box input{flex:1;width:auto}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .hero{padding:3rem 0 2.6rem}
+  .topic{flex-wrap:wrap}
+  .topic-side{margin-left:0;text-align:left;width:100%;display:flex;gap:.6rem;align-items:center}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .join{padding:2rem 1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">妻</span>
+      <span>妻社<small>全国夫妻论坛官方</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">社区介绍</a>
+      <a href="#boards">精选版块</a>
+      <a href="#topics">热门话题</a>
+      <a href="#guide">交流指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入社区</a>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索版块或话题" aria-label="搜索版块或话题">
+        <button class="search-btn" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>妻社：<em>全国夫妻论坛官方</em>交流社区</h1>
+        <p>妻社是一个面向全国夫妻与情侣家庭的公开交流平台。这里不谈空泛理论，只记录真实的婚姻日常：如何把话说开、如何分工搭伙、如何守护家庭的长期节奏。官方团队持续维护版块秩序，让每一次交流都落在生活本身。</p>
+        <ul class="hero-badges">
+          <li>全国夫妻论坛官方运营</li>
+          <li>实名意愿注册制</li>
+          <li>版主每日巡查</li>
+          <li>内容持续更新</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#boards">浏览精选版块</a>
+          <a class="btn btn-ghost" href="#join">加入妻社</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=80" alt="一对夫妻在客厅共同讨论家庭生活安排的场景">
+        <figcaption>妻社社区实景：夫妻围坐交流，把家庭议题放到桌面上谈</figcaption>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>已上线版块</span></div>
+          <div><strong>36万</strong><span>累计交流帖</span></div>
+          <div><strong>24小时</strong><span>版主巡查轮值</span></div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <h2 class="section-title">关于妻社 · 全国夫妻论坛官方社区</h2>
+          <p>妻社从一句朴素的愿望开始：让愿意认真经营婚姻的普通人，有一个可以放心说话的地方。作为全国夫妻论坛的官方站点，我们把内容质量与交流秩序放在第一位，所有版块均围绕夫妻关系与家庭生活展开，拒绝与主题无关的广告和捷径话术。</p>
+          <p>社区采用分区管理：情感对话区、家庭日程区、同城线下区、求助互助区各有独立的版主团队，帖子在发布后会经过关键词与人工双重核验。我们相信，好的交流社区不是靠数量堆出来的，而是靠每一次回帖的认真程度撑起来的。</p>
+          <ul class="about-points">
+            <li><b>官方运营</b>：妻社由全国夫妻论坛官方团队直接维护，版块命名、规则与巡查均统一标准。</li>
+            <li><b>真实经验</b>：鼓励结合自身婚姻经历发言，避免空谈与复制粘贴式回复。</li>
+            <li><b>隐私保护</b>：支持匿名马甲发言，涉及家庭细节时默认隐藏可识别信息。</li>
+            <li><b>长期存档</b>：优质帖子会进入妻社精华库，供后来者检索参考。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1520038410233-7141be7e6f97?auto=format&fit=crop&w=900&q=80" alt="夫妻两人在阳台边翻看家庭计划本的温馨画面">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="boards">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">精选交流版块</h2>
+        <p class="section-sub">按标签筛选你想参与的讨论方向，每个版块都由妻社官方版主团队负责日常维护。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="版块标签筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="情感">情感对话</button>
+        <button class="chip" data-filter="家庭">家庭日程</button>
+        <button class="chip" data-filter="同城">同城互动</button>
+        <button class="chip" data-filter="互助">求助互助</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="情感">
+          <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=700&q=80" alt="夫妻在晚饭后面对面交谈倾听彼此想法的场景">
+          <div class="card-body">
+            <span class="card-tag">情感对话</span>
+            <h3>把话说完：夫妻沟通的四个真实练习</h3>
+            <p>从“先复述再回应”到“情绪命名”，用一周时间把家庭对话节奏慢下来，很多误会会在复述环节自然消解。</p>
+            <div class="card-meta">
+              <span>更新于 2026-12-02</span>
+              <button class="like-btn" type="button" data-likes="264">♡ 264</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家庭">
+          <img src="https://images.unsplash.com/photo-1504274066651-8d31a536b11a?auto=format&fit=crop&w=700&q=80" alt="夫妻共同整理家庭周计划表和待办清单的场景">
+          <div class="card-body">
+            <span class="card-tag">家庭日程</span>
+            <h3>家庭周例会：十分钟对齐一周分工</h3>
+            <p>把家务、接送、长辈探视和两个人的独处时间写进同一张表，家庭事务不再靠临时喊人来解决。</p>
+            <div class="card-meta">
+              <span>更新于 2026-12-01</span>
+              <button class="like-btn" type="button" data-likes="189">♡ 189</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="同城">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=700&q=80" alt="多对夫妻在社区活动室参加同城交流聚会的场景">
+          <div class="card-body">
+            <span class="card-tag">同城互动</span>
+            <h3>同城夫妻兴趣小组的组建方式</h3>
+            <p>先线上聊两周再线下见面，人数控制在六组以内，话题提前公布，让线下互动始终围绕具体生活经验。</p>
+            <div class="card-meta">
+              <span>更新于 2026-11-30</span>
+              <button class="like-btn" type="button" data-likes="142">♡ 142</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="互助">
+          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=700&q=80" alt="一对夫妻在夜晚台灯下安静商议家庭分歧的画面">
+          <div class="card-body">
+            <span class="card-tag">求助互助</span>
+            <h3>冷战超过三天，如何破冰不失体面</h3>
+            <p>不翻旧账、不逼表态，先处理情绪再处理事项。版主整理的破冰句式清单，已在互助区被反复引用。</p>
+            <div class="card-meta">
+              <span>更新于 2026-11-29</span>
+              <button class="like-btn" type="button" data-likes="311">♡ 311</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="情感">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=80" alt="夫妻一同参加兴趣课程并相互交流的轻松场景">
+          <div class="card-body">
+            <span class="card-tag">情感对话</span>
+            <h3>婚后共同培养一项新爱好有多重要</h3>
+            <p>共同兴趣提供的是并肩做事的经验，而不是单纯消磨时间。从厨艺到徒步，社区成员分享了各自的启动方式。</p>
+            <div class="card-meta">
+              <span>更新于 2026-11-27</span>
+              <button class="like-btn" type="button" data-likes="228">♡ 228</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家庭">
+          <img src="https://images.unsplash.com/photo-1484820540004-14229fe36ca4?auto=format&fit=crop&w=700&q=80" alt="家庭成员围绕餐桌讨论月度开支与储蓄计划的画面">
+          <div class="card-body">
+            <span class="card-tag">家庭日程</span>
+            <h3>家庭财务透明化的温和做法</h3>
+            <p>不是查账，而是建立共同的知情节奏。每月一次固定沟通，把大额支出与储蓄目标一起看完。</p>
+            <div class="card-meta">
+              <span>更新于 2026-11-25</span>
+              <button class="like-btn" type="button" data-likes="203">♡ 203</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="同城">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=700&q=80" alt="夫妻在户外公园长椅上交谈并做记录的场景">
+          <div class="card-body">
+            <span class="card-tag">同城互动</span>
+            <h3>周末短途出行的夫妻共识清单</h3>
+            <p>预算、时长、体力与情绪四个维度先对齐，再决定目的地。同城区已更新三批可达性较高的路线建议。</p>
+            <div class="card-meta">
+              <span>更新于 2026-11-23</span>
+              <button class="like-btn" type="button" data-likes="167">♡ 167</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="互助">
+          <img src="https://images.unsplash.com/photo-1519419166318-4f5c678b646d?auto=format&fit=crop&w=700&q=80" alt="夫妻在客厅一起翻阅育儿与家庭沟通书籍的场景">
+          <div class="card-body">
+            <span class="card-tag">求助互助</span>
+            <h3>与双方父母相处的边界如何谈</h3>
+            <p>把“帮忙”和“决定权”分开讨论，是互助区里被最多夫妻采纳的思路，相关案例已归档到精华库。</p>
+            <div class="card-meta">
+              <span>更新于 2026-11-21</span>
+              <button class="like-btn" type="button" data-likes="275">♡ 275</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的版块，换个标签试试，或者直接使用顶部搜索框。</p>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">本周热门话题</h2>
+        <p class="section-sub">来自妻社全国夫妻论坛官方的每周话题榜，按讨论热度与回复质量综合排序。点击收藏可稍后在个人页面查看。</p>
+      </div>
+
+      <div class="topic-list">
+        <article class="topic">
+          <span class="topic-idx">01</span>
+          <div>
+            <h3>婚姻里的“小事不过夜”，能坚持多久</h3>
+            <p>话题提出后收到大量真实回答，多数夫妻认为关键不在于立刻解决，而在于不把情绪留到第二天再叠加。</p>
+          </div>
+          <div class="topic-side">
+            <span>回复 486</span>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="topic">
+          <span class="topic-idx">02</span>
+          <div>
+            <h3>双职工家庭如何保证两个人的独处时间</h3>
+            <p>社区成员普遍建议把独处时间写进家庭日程，而不是等“有空再说”，这样更容易被执行。</p>
+          </div>
+          <div class="topic-side">
+            <span>回复 372</span>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="topic">
+          <span class="topic-idx">03</span>
+          <div>
+            <h3>婚内消费观念差异的温和协商方式</h3>
+            <p>先划分共同账户与个人账户，再讨论大额支出的沟通门槛，讨论中减少了对与错的评判。</p>
+          </div>
+          <div class="topic-side">
+            <span>回复 318</span>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="topic">
+          <span class="topic-idx">04</span>
+          <div>
+            <h3>同城夫妻互助小组的经验分享会</h3>
+            <p>八组夫妻围绕家务分配与情绪支持交换做法，会后整理的纪要已收录在同城互动区。</p>
+          </div>
+          <div class="topic-side">
+            <span>回复 259</span>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="topic">
+          <span class="topic-idx">05</span>
+          <div>
+            <h3>婚后共同成长：夫妻一起读书的实践</h3>
+            <p>每月一本、每次半小时、只聊感受不考知识点，这一方式在情感对话区获得不少认可。</p>
+          </div>
+          <div class="topic-side">
+            <span>回复 214</span>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">妻社交流指南</h2>
+        <p class="section-sub">在妻社发帖与回帖之前，请先了解社区的交流原则。清晰的规则，是让全国夫妻论坛官方社区保持可信度的前提。</p>
+      </div>
+
+      <div class="about-grid">
+        <div>
+          <h3>三条基本原则</h3>
+          <p>第一，谈经历也谈方法。分享自己的婚姻片段时，尽量说明当时做了什么、结果如何，这比给出结论更有参考价值。第二，尊重不同家庭的选择。妻社不评判任何一对夫妻的生活方式，只讨论做法本身是否适合自己的处境。</p>
+          <p>第三，保护彼此隐私。发布内容时请隐去可识别他人的信息，涉及未成年人的内容一律不公开讨论。官方版主会在发现违规内容时及时处理，也欢迎各位成员通过举报入口反馈。</p>
+          <p>妻社的精华库长期收录优质讨论，从沟通练习到家庭日程安排都有成体系的整理。新成员可以从“求助互助”区的置顶帖开始，快速了解社区语境和回复习惯。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80" alt="夫妻在书房共同浏览社区交流指南并做笔记">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">常见问题</h2>
+        <p class="section-sub">关于妻社注册、发帖与版块规则的集中说明。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>妻社是官方站点吗？与全国夫妻论坛是什么关系？</span>
+            <span class="mark" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>是的。妻社是全国夫妻论坛官方社区站点，栏目规划、版主团队与内容审核均由官方统一负责。所有版块名称与规则以站内公告为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>注册时是否需要实名？</span>
+            <span class="mark" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>妻社实行实名意愿注册制，注册时仅需提供基础联系方式并确认遵守社区规范。发言时可使用匿名马甲，避免暴露可识别家庭细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>为什么我的帖子被限制展示？</span>
+            <span class="mark" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>常见原因是内容包含可识别他人的信息、与主题无关的推广，或涉及不适合公开讨论的未成年人内容。版主会通过站内消息告知具体原因，修改后可重新提交。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>同城互动如何保证安全？</span>
+            <span class="mark" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>建议先在线交流至少两周再考虑线下见面，活动选择公开场所，人数控制在六组以内。妻社不代收费用，也不组织任何形式的私下交易。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何联系官方客服或提交反馈？</span>
+            <span class="mark" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>可通过页面右下角的反馈入口提交问题，或在任意版块使用举报功能。官方客服会在工作日二十四小时内回复，涉及规则变更的建议会汇总到月度公告。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="join">
+        <h2>加入妻社，从一次认真发帖开始</h2>
+        <p>无论你正处在婚姻的甜蜜阶段，还是需要寻找一个可以倾诉的地方，妻社都欢迎你。注册后即可参与全部版块讨论，收藏话题、记录心得、与来自全国各地的夫妻交换真实经验。</p>
+        <div class="join-actions">
+          <button class="btn btn-primary" id="joinBtn" type="button">立即注册入口</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">妻社 · 全国夫妻论坛官方</p>
+        <p style="font-size:.88rem;margin:0">专注夫妻情感交流与婚姻经营的公开社区，以真实经验连接家庭，以清晰规则维护讨论质量。</p>
+      </div>
+      <div>
+        <h4>交流版块</h4>
+        <ul>
+          <li><a href="#boards">情感对话区</a></li>
+          <li><a href="#boards">家庭日程区</a></li>
+          <li><a href="#boards">同城互动区</a></li>
+          <li><a href="#boards">求助互助区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区规则</h4>
+        <ul>
+          <li><a href="#guide">交流指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入社区</a></li>
+          <li><a href="#about">关于妻社</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>官方邮箱：service@qishe.example</li>
+          <li>客服时间：工作日 9:00–18:00</li>
+          <li>内容举报：站内举报入口</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 妻社 全国夫妻论坛官方社区 · 保留所有权利</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">注册入口</h3>
+    <p id="modalText">妻社注册为实名意愿制，提交后将收到官方确认邮件。请提前阅读交流指南与社区规则。</p>
+    <button class="close-modal" id="closeModal" type="button">知道了</button>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-open');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-open'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('is-open');
+        navToggle.textContent = '☰';
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all' || card.dataset.cat === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      applyFilter('all');
+      chips.forEach(function(c){ c.classList.toggle('is-active', c.dataset.filter === 'all'); });
+      showToast('已显示全部版块');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    chips.forEach(function(c){ c.classList.remove('is-active'); });
+    emptyTip.style.display = visible ? 'none' : 'block';
+    emptyTip.textContent = visible ? '' : '没有搜索到“' + searchInput.value.trim() + '”相关内容，试试“沟通”“家庭”或“同城”。';
+    showToast(visible ? '找到 ' + visible + ' 个相关版块' : '未找到匹配内容');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      if(btn.classList.contains('is-liked')){
+        btn.classList.remove('is-liked');
+        btn.textContent = '♡ ' + base;
+      }else{
+        btn.classList.add('is-liked');
+        btn.textContent = '♥ ' + (base + 1);
+        showToast('已点赞这篇文章');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('is-fav')){
+        btn.classList.remove('is-fav');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('is-fav');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入个人收藏');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 注册弹窗 */
+  var modal = document.getElementById('modal');
+  var joinBtn = document.getElementById('joinBtn');
+  var closeModal = document.getElementById('closeModal');
+  joinBtn.addEventListener('click', function(){ modal.classList.add('is-open'); });
+  closeModal.addEventListener('click', function(){ modal.classList.remove('is-open'); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('is-open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('is-open');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('站点链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('is-show'); }
+    else{ backTop.classList.remove('is-show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
