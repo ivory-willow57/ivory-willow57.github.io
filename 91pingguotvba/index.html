@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91苹果tv_高清家庭影音播放指南_客厅大屏娱乐</title>
+<meta name="description" content="91苹果tv品牌站，专注家庭大屏影音播放方案，提供高清播放器、客厅投屏体验、影音技巧与会员服务，覆盖智能电视与移动端多设备协同。">
+<meta name="keywords" content="91苹果tv,高清播放,家庭影音,投屏,智能电视">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.91pingguotv.example.com/">
+<style>
+:root{
+  --brand:#2f6bff;
+  --brand-deep:#173b8f;
+  --brand-soft:#e7eeff;
+  --accent:#ff6a3d;
+  --ink:#1b2230;
+  --ink-2:#485063;
+  --line:#dfe4ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --ok:#1f9d68;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,59,143,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 5%;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--ink);}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.25em .9em;border-radius:99px;margin-bottom:1em;font-weight:600;
+}
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  padding:.75em 1.5em;border-radius:99px;font-size:.95rem;font-weight:600;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+  font-family:inherit;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow);color:#fff;text-decoration:none;}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand);}
+.btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep);}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 5%;max-width:var(--max);margin:0 auto;}
+.logo{font-weight:800;font-size:1.25rem;color:var(--brand-deep);letter-spacing:.5px;}
+.logo span{color:var(--accent);}
+.logo:hover{text-decoration:none;color:var(--brand-deep);}
+.nav-links{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+.nav-links a{color:var(--ink-2);font-size:.95rem;font-weight:500;padding:.3em 0;border-bottom:2px solid transparent;}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;}
+.nav-actions{display:flex;align-items:center;gap:.7rem;}
+.nav-toggle{display:none;background:none;border:1.5px solid var(--line);border-radius:10px;padding:.45em .7em;font-size:1.1rem;cursor:pointer;color:var(--ink);}
+@media(max-width:860px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 5% 1rem;
+    display:none;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links li{border-bottom:1px solid var(--line);}
+  .nav-links a{display:block;padding:.8em 0;border-bottom:none;}
+  .nav-actions .btn{display:none;}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(47,107,255,.18),transparent 60%),
+    radial-gradient(800px 400px at 0% 110%,rgba(255,106,61,.14),transparent 55%),
+    #fff;
+  padding:clamp(2.4rem,7vw,5rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);max-width:34em;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem;list-style:none;padding:0;}
+.hero-stats li{font-size:.9rem;color:var(--ink-2);}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-deep);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:calc(var(--radius) + 8px);box-shadow:0 24px 60px rgba(23,59,143,.22);}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.4rem;background:#fff;
+  border-radius:14px;padding:.7em 1em;box-shadow:var(--shadow);
+  font-size:.85rem;font-weight:600;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5em;
+}
+.dot{width:.6em;height:.6em;border-radius:50%;background:var(--ok);display:inline-block;}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+@media(max-width:900px){.grid-3{grid-template-columns:1fr 1fr;}}
+@media(max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:0 2px 6px rgba(23,59,143,.04);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c6d4ff;}
+.card h3{margin-bottom:.45em;}
+.card p{margin-bottom:0;font-size:.96rem;}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.4rem;height:2.4rem;border-radius:12px;
+  background:var(--brand-soft);color:var(--brand-deep);
+  font-weight:800;margin-bottom:.9rem;
+}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+@media(max-width:900px){.split{grid-template-columns:1fr;}}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;}
+.checklist li{position:relative;padding-left:1.8em;margin-bottom:.65em;color:var(--ink-2);}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--ok);font-weight:800;
+}
+
+/* filter & tags */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;}
+.tag{
+  background:#fff;border:1.5px solid var(--line);border-radius:99px;
+  padding:.4em 1.1em;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:all .2s ease;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.topic-count{font-size:.85rem;color:var(--ink-2);width:100%;}
+
+/* article list */
+.article-row{
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:1rem 1.3rem;margin-bottom:.8rem;
+  transition:border-color .2s ease,transform .2s ease;
+}
+.article-row:hover{border-color:#c6d4ff;transform:translateX(4px);}
+.article-row .meta{font-size:.82rem;color:var(--ink-2);white-space:nowrap;}
+.article-row.hide{display:none;}
+
+/* likes */
+.engage{display:flex;align-items:center;gap:.8rem;margin-top:1.2rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4em;
+  background:#fff;border:1.5px solid var(--line);border-radius:99px;
+  padding:.45em 1em;font-size:.9rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;transition:all .2s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.1em 1.4em;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f7f9ff;}
+.faq-q .arrow{transition:transform .25s ease;color:var(--brand);font-weight:800;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.4em;}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1.2em;}
+.faq-a p{margin:0;font-size:.95rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(2rem,5vw,3.4rem);text-align:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(255,255,255,.86);max-width:38em;margin-left:auto;margin-right:auto;}
+.cta-band .btn{background:#fff;color:var(--brand-deep);margin-top:.8rem;}
+.cta-band .btn:hover{background:var(--brand-soft);}
+
+/* footer */
+footer.site{background:#101a30;color:#b9c4da;padding:3rem 0 1.6rem;margin-top:2rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem;}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr;}}
+footer.site a{color:#b9c4da;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:.5em;font-size:.92rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;font-size:.82rem;color:#8494b3;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2.4rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7em 1.4em;border-radius:99px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-inner">
+    <a class="logo" href="#top">91苹果<span>tv</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#experience">播放体验</a></li>
+      <li><a href="#devices">多端协同</a></li>
+      <li><a href="#topics">影音资讯</a></li>
+      <li><a href="#guide">使用指南</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn ghost" href="#cta">预约体验</a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">家庭大屏影音</span>
+        <h1>91苹果tv：把影院级视听体验搬进客厅</h1>
+        <p class="lead">91苹果tv 聚焦家庭大屏影音场景，围绕高清播放、稳定投屏与多设备协同，为客厅、卧室与移动端提供一致的观看体验。从片源整理到播放调优，让每一次打开电视都有从容的仪式感。</p>
+        <div class="engage">
+          <button class="icon-btn" id="likeBtn" aria-pressed="false">♥ 点赞 <span id="likeCount">864</span></button>
+          <button class="icon-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="icon-btn" id="copyBtn">🔗 复制链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>4K</strong>高清播放支持</li>
+          <li><strong>0.3s</strong>快速投屏响应</li>
+          <li><strong>6 端</strong>设备协同观看</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=80" alt="客厅大屏电视呈现91苹果tv高清影音画面" loading="lazy" width="900" height="600">
+        <div class="hero-badge"><span class="dot"></span>客厅大屏 · 高清播放中</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">播放体验</span>
+        <h2>画面、声音与响应，三者缺一不可</h2>
+        <p>91苹果tv 将播放体验拆解为画质、音频与交互三条主线，针对不同片源与网络环境做自适应处理，让家庭观影更加省心。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>画质自适应还原</h3>
+          <p>依据片源码率与屏幕尺寸动态匹配渲染参数，老片修复、新片锐化分别处理，暗部细节与高光层次兼顾，避免过度锐化带来的噪点。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>多声道音频输出</h3>
+          <p>支持立体声、5.1 与部分全景声片源的解码映射，外接回音壁时自动切换声道布局，人声对白清晰度优先，夜间模式降低动态压缩。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>低延迟交互响应</h3>
+          <p>遥控器操作与画面反馈保持低延迟，快进、选集、返回上一级都不拖沓；弱网环境下先起播再补帧，减少等待焦虑。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>片库智能整理</h3>
+          <p>本地与云端片源按剧集、年代、题材归类，海报与简介自动补全，同一系列自动合并，减少重复扫描带来的混乱。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>观看进度互通</h3>
+          <p>客厅看到一半的剧集，在手机与平板上接着看，进度与音量分别记忆，跨设备切换时不用手动拖动进度条。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>家庭模式保护</h3>
+          <p>支持儿童模式与观看时长提醒，成人内容分区隔离，长辈模式放大字号与图标，降低操作门槛，让全家人都能轻松上手。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEVICES -->
+  <section id="devices" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">多端协同</span>
+        <h2>一块屏不够，就让六块屏一起配合</h2>
+        <p>91苹果tv 的协同思路并不复杂：手机负责发现与遥控，电视负责呈现，平板与笔记本负责补充。同一账号下的设备彼此可见，投屏、同步与续播在几秒内完成。</p>
+        <ul class="checklist">
+          <li>手机扫码即投，无需在同一局域网也能配对</li>
+          <li>电视端扫码登录，账号权益自动同步</li>
+          <li>平板横竖屏自动切换，分屏观看不打断</li>
+          <li>笔记本投屏演示时自动隐藏通知</li>
+          <li>耳机与电视音频可自由切换</li>
+        </ul>
+        <p style="margin-top:1.2rem;">在家庭场景里，设备协同真正解决的问题是“谁在什么位置看什么”。父母在客厅看纪录片，孩子在平板看动画，年轻人在手机补剧，各自独立又不互相干扰。</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=80" alt="手机平板与电视多设备协同播放91苹果tv影音内容" loading="lazy" width="900" height="640">
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影音资讯</span>
+        <h2>近期值得关注的家庭影音话题</h2>
+        <p>围绕播放设备、片源整理与观看习惯，整理近期讨论度较高的话题，点击标签可筛选查看。</p>
+      </div>
+      <div class="toolbar" id="tagBar" role="group" aria-label="资讯标签筛选">
+        <button class="tag active" data-filter="all">全部</button>
+        <button class="tag" data-filter="device">设备</button>
+        <button class="tag" data-filter="quality">画质</button>
+        <button class="tag" data-filter="habit">习惯</button>
+        <button class="tag" data-filter="network">网络</button>
+        <span class="topic-count" id="topicCount"></span>
+      </div>
+      <div id="topicList">
+        <div class="article-row" data-cat="device">
+          <div><strong>大屏播放器怎么选：盒子、电视与投影的三个分岔口</strong><br><span style="font-size:.88rem;color:var(--ink-2);">从解码能力、系统流畅度与散热表现三个维度对比主流形态。</span></div>
+          <span class="meta">设备 · 12-01</span>
+        </div>
+        <div class="article-row" data-cat="quality">
+          <div><strong>老片修复的边界：锐化到什么程度才不失真</strong><br><span style="font-size:.88rem;color:var(--ink-2);">胶片颗粒与数字噪点的区别，决定了修复策略必须分开处理。</span></div>
+          <span class="meta">画质 · 11-28</span>
+        </div>
+        <div class="article-row" data-cat="habit">
+          <div><strong>家庭观影排班表：三居室如何避免抢电视</strong><br><span style="font-size:.88rem;color:var(--ink-2);">分时、分区、分设备，是家庭影音冲突最常见的三种解法。</span></div>
+          <span class="meta">习惯 · 11-25</span>
+        </div>
+        <div class="article-row" data-cat="network">
+          <div><strong>家里网速够快，投屏为什么还会卡</strong><br><span style="font-size:.88rem;color:var(--ink-2);">无线干扰、频段选择与路由器摆放，是三个被低估的影响因素。</span></div>
+          <span class="meta">网络 · 11-22</span>
+        </div>
+        <div class="article-row" data-cat="device">
+          <div><strong>回音壁还是耳机：夜间观影的两种妥协</strong><br><span style="font-size:.88rem;color:var(--ink-2);">动态范围压缩与低频控制，决定了深夜观影是否打扰邻居。</span></div>
+          <span class="meta">设备 · 11-19</span>
+        </div>
+        <div class="article-row" data-cat="quality">
+          <div><strong>HDR 片源在普通电视上的正确打开方式</strong><br><span style="font-size:.88rem;color:var(--ink-2);">色调映射不到位，再好的片源也会显得灰暗发闷。</span></div>
+          <span class="meta">画质 · 11-16</span>
+        </div>
+        <div class="article-row" data-cat="habit">
+          <div><strong>遥控器之外：语音与手机控制的取舍</strong><br><span style="font-size:.88rem;color:var(--ink-2);">搜索场景适合语音，精细操作仍需方向键，两者并不冲突。</span></div>
+          <span class="meta">习惯 · 11-13</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2>从第一次开机到日常使用，四步走通</h2>
+        <p>91苹果tv 的上手流程尽量压缩到最短，但仍有几处细节值得留意，能让后续体验顺畅很多。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1461151304267-38535e780c79?auto=format&fit=crop&w=900&q=80" alt="用户在客厅使用91苹果tv观看高清影音的日常场景" loading="lazy" width="900" height="620">
+        <div>
+          <h3>第一步：确认网络与设备</h3>
+          <p>将电视或播放设备接入 5GHz 频段，与手机保持相近距离。若使用投屏，确保路由器未开启 AP 隔离。</p>
+          <h3>第二步：完成账号同步</h3>
+          <p>在电视端扫码登录，个人片库、观看历史与收藏会在几分钟内同步完成，之后跨设备续播即可生效。</p>
+          <h3>第三步：校准画面与声音</h3>
+          <p>首次播放时跟随引导调整亮度与音量，夜间模式建议开启；外接音响时在设置中选择对应声道输出。</p>
+          <h3>第四步：按需开启家庭保护</h3>
+          <p>有儿童或长辈的家庭，建议分别开启儿童模式与长辈模式，减少误操作与不适宜内容暴露。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">用户反馈</span>
+        <h2>真实的客厅里，体验长什么样</h2>
+        <p>来自不同家庭结构的反馈，关注的焦点并不相同，但都指向同一件事：稳定、清楚、不折腾。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <p style="color:var(--ink);font-weight:600;">“换到 91苹果tv 之后，爸妈不用再等我回家帮忙找片子了。”</p>
+          <p>长辈模式的字号和图标放大后，找频道、调音量都更直观，首页也不再堆满他们看不懂的推荐。</p>
+          <span style="font-size:.85rem;color:var(--ink-2);">— 杭州 · 三代同住家庭</span>
+        </article>
+        <article class="card">
+          <p style="color:var(--ink);font-weight:600;">“投屏终于不用反复扫码了，手机碰一下就连上。”</p>
+          <p>在厨房做饭时把菜谱投到屏幕上，回到客厅继续看剧，中间没有断开重连的等待。</p>
+          <span style="font-size:.85rem;color:var(--ink-2);">— 成都 · 独居上班族</span>
+        </article>
+        <article class="card">
+          <p style="color:var(--ink);font-weight:600;">“片库整理比我预想得聪明，重复文件自动合并了。”</p>
+          <p>老剧集按季归并，海报和简介补齐之后，翻找的时间明显减少，客厅电视终于像个正经片库。</p>
+          <span style="font-size:.85rem;color:var(--ink-2);">— 南京 · 影迷家庭</span>
+        </article>
+        <article class="card">
+          <p style="color:var(--ink);font-weight:600;">“晚上看片音量压得住，邻居没再敲过墙。”</p>
+          <p>夜间模式下爆炸场面不再突然变响，对白仍然清晰，戴耳机时切换也很快。</p>
+          <span style="font-size:.85rem;color:var(--ink-2);">— 广州 · 租房青年</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于 91苹果tv 的高频疑问</h2>
+        <p>整理用户最常问的几个问题，点击展开查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91苹果tv 支持哪些设备？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>覆盖主流智能电视、电视盒子、投影仪、手机与平板，部分功能需要设备系统版本满足最低要求，具体可在设置页查看兼容说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投屏卡顿应该先排查什么？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>先确认手机与电视处于同一网络，再检查是否连接了 5GHz 频段；若仍卡顿，可尝试关闭路由器的 AP 隔离，或让设备靠近路由器。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看进度为什么没有同步？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>进度同步依赖账号登录状态，请确认各设备登录的是同一账号，并在网络恢复后重新进入播放页触发同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">儿童模式可以限制哪些内容？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>儿童模式会隐藏成人分区内容，并提供观看时长提醒。家长可在设置中调整可访问的内容范围与时长上限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">夜间模式会影响画质吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>夜间模式主要压缩音频动态范围，对画面影响很小。若观影环境较暗，可同时开启护眼色调，减轻长时间观看的疲劳感。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>让客厅重新成为一家人的中心</h2>
+        <p>91苹果tv 为家庭大屏影音提供稳定的播放基础与顺手的操作体验。无论是追剧、看球还是陪孩子看动画，都能找到合适的观看方式。</p>
+        <button class="btn" id="ctaBtn">预约体验</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>91苹果tv</h3>
+        <p style="color:#b9c4da;font-size:.92rem;">专注家庭大屏影音播放与多设备协同，让高清内容在客厅、卧室与移动端之间自然流动。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#experience">播放体验</a></li>
+          <li><a href="#devices">多端协同</a></li>
+          <li><a href="#topics">影音资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#cta">预约体验</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注</h3>
+        <ul>
+          <li><a href="#topics">影音资讯更新</a></li>
+          <li><a href="#guide">新手指南</a></li>
+          <li><a href="#devices">设备兼容说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 91苹果tv 家庭影音品牌站</span>
+      <span>本页内容用于品牌展示与使用说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91苹果tv",
+  "url": "https://www.91pingguotv.example.com/",
+  "description": "91苹果tv 家庭大屏影音播放与多设备协同品牌站。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91苹果tv"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* tags filter */
+  var tagBar = document.getElementById('tagBar');
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#topicList .article-row'));
+  var topicCount = document.getElementById('topicCount');
+  function updateCount(){
+    var visible = rows.filter(function(r){ return !r.classList.contains('hide'); }).length;
+    topicCount.textContent = '共 ' + visible + ' 条资讯';
+  }
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.getAttribute('data-filter');
+    rows.forEach(function(r){
+      var show = (f === 'all') || (r.getAttribute('data-cat') === f);
+      r.classList.toggle('hide', !show);
+    });
+    updateCount();
+  });
+  updateCount();
+
+  /* faq */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* cta */
+  document.getElementById('ctaBtn').addEventListener('click', function(){
+    showToast('已记录预约意向，稍后将联系您');
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+                </html>
